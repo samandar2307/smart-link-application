@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#FFFFFF">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="How to Use SmartLinkConnector ? "
+        android:textStyle="bold"
+        android:textColor="#000"
+        android:textSize="20dp">
+
+    </TextView>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="488dp"
+        android:layout_marginTop="5dp"
+        android:layout_gravity="center"
+        android:layout_marginLeft="10dp"
+        android:layout_weight="1"
+        android:text="  SmartLinkConnector is designed to help you manage useful links easily. On the main screen, you will see four large buttons. When you tap any of them, a window will appear where you can enter a link. Below the input field, there are three buttons: the star button adds the link to your Favorites, the Add button saves the link to the selected main button, and the Close button returns you to the main screen.
+
+At the top-right corner of the app, tap the three dots to register, edit, or delete your profile.
+
+At the bottom of the screen, there are four navigation icons: Home takes you back to the main screen, Selected displays your favorite links, Help button brings you how to this app, and More lets you write and save personal notes."
+        android:textColor="#000000"
+        android:textSize="20sp" />
+
+    <!-- Нижняя панель -->
+</LinearLayout>
